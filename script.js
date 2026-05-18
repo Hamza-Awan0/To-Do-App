@@ -7,7 +7,7 @@ const addButton = document.getElementById('addButton');
 addButton.addEventListener("click", () => {
     let taskText = todoInput.value.trim();
     if (taskText === '') {
-        alert("Invalid Value, enter again");
+        alert("Enter a task!");
         return;
     } 
     const newTodo = {
